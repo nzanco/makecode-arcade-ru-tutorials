@@ -1,6 +1,6 @@
 {
     "name": "makecode-arcade-ru-tutorials",
-    "version": "0.14.1",
+    "version": "0.15.0",
     "description": "Russian-language MakeCode Arcade tutorials and Skillmaps for Neuronka.",
     "license": "MIT",
     "dependencies": {
@@ -15,6 +15,7 @@
         "tutorials/m01-l01-v4.md",
         "tutorials/m01-l01-v5.md",
         "tutorials/m01-l01-v6.md",
+        "tutorials/m01-l01-v7.md",
         "tutorials/m01-l02-v1.md",
         "tutorials/m01-l02-v2.md",
         "tutorials/m01-l03-v1.md",
@@ -40,6 +41,7 @@
         "_locales/ru/tutorials/m01-l01-v4.md",
         "_locales/ru/tutorials/m01-l01-v5.md",
         "_locales/ru/tutorials/m01-l01-v6.md",
+        "_locales/ru/tutorials/m01-l01-v7.md",
         "_locales/ru/tutorials/m01-l02-v1.md",
         "_locales/ru/tutorials/m01-l02-v2.md",
         "_locales/ru/tutorials/m01-l03-v1.md",
