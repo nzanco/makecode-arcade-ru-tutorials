@@ -67,7 +67,9 @@
         "_locales/ru/tutorials/m01-l01-v1.md",
         "tutorials/m01-l01-v1.md",
         "_locales/ru/tutorials/m01-l01-v2.md",
-        "tutorials/m01-l01-v2.md"
+        "tutorials/m01-l01-v2.md",
+        "tutorials/m01-l02-v5.md",
+        "_locales/ru/tutorials/m01-l02-v5.md"
     ],
     "supportedTargets": [
         "arcade"
