@@ -113,8 +113,7 @@
         "_locales/ru/tutorials/m02-l07-v4.md",
         "tutorials/m02-l07-v4.md",
         "_locales/ru/tutorials/m02-l06-v7.md",
-        "tutorials/m02-l06-v7.md",
-        "tutorials/zz-test-ext.md"
+        "tutorials/m02-l06-v7.md"
     ],
     "supportedTargets": [
         "arcade"
